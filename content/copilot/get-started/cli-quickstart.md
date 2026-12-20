@@ -1,4 +1,4 @@
----
+--- 
 title: Getting started with GitHub Copilot CLI
 shortTitle: Copilot CLI quickstart
 intro: Quickly learn how to use {% data variables.copilot.copilot_cli %}.
